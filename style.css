@@ -62,3 +62,38 @@ body {
     font-family: var(--fonte-texto);
 }
 
+header{background-color: var(--cor-primaria);
+       color: var(--cor-contraste);
+       text-align:center;
+       margin: 0 auto;
+       padding: 16px;
+      }
+
+main {
+    background-color: var(--cor-fundo);
+    color: var(--cor-primria);
+margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+article{
+    display: flex;
+    box-shadow:
+
+
+
+
+
+
+
+
+
+
+    
+    
+
+
+       
