@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dicas importantes de receitas que gosto de fazer!</title>
+    <link rel="stylesheet" href="style.css">
     </head>
     
 
@@ -60,10 +61,9 @@
             <img src="imagem-blog.png"
                 alt="Logotipo conceitual de tecnologia e educação: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
             <div>
-                <h2></h2>
+                <h2>Um bom bolo de cenoura com cebertura de chocolate!</h2>
                 <p class="artigo-autor">Por: Myriam Santos</p>
-                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de
-                    tecnologia.</p>
+                <p>Esse sabor de bolo é bem clássico para café da manhâ ou lanche da tarde.</p>
                 <button>❤️ <span>0</span></button>
                 <button>👍 <span>0</span></button>
             </div>
@@ -120,28 +120,9 @@
                 <button>👍 <span>0</span></button>
             </div>
         </article>
+        <button class="btn-tema-escuro"> </button>
     </main>
-</body>
-<script>
-    const botoes = document.querySelectorAll("button");
+    <script src="script.js"></script>
 
-    botoes.forEach(function (botao) {
-        let curtiu = false;
-        botao.addEventListener("click", botaoClicado);
-        function botaoClicado() {
-            console.log("fui clicado");
-            let texto = botao.querySelector("span");
-            if (curtiu === false){
-                texto.textContent++;
-                curtiu = true;
-            } else{
-                texto.textContent--;
-                curtiu = false;
-            }
-        }
-    })
-
-
-</script>
 </body>
 </html>
